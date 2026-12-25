@@ -2,6 +2,11 @@
 
 C++ learning projects by Amrit Joshi, a computer science student at South Dakota State University preparing for software engineering internships.
 
+| Project | Focus | Demo |
+| --- | --- | --- |
+| [TraceForge V1.0](TraceForge/traceforge.cpp) | Singly linked lists and dynamic memory | [Sample run](TraceForge/DEMO.md) |
+| [Student GPA Record System](Student-GPA-Record-System/main.cpp) | Structures, vectors, input validation, and file output | [Sample run](Student-GPA-Record-System/DEMO.md) |
+
 ## TraceForge V1.0
 
 A console event tracker implemented with a singly linked list.
@@ -40,13 +45,11 @@ Event ID input needs validation, duplicate IDs are allowed, and events are not s
 
 Improve input handling; prevent duplicate IDs; add a tail pointer, timestamps, severity levels, updates, filters, statistics, CSV persistence, modular source files, CMake, and automated tests.
 
-The V1.0 source is preserved as written. V2.0 improvements will be implemented by the author as part of a guided learning process.
+V2.0 development is in progress. The features above are planned and are not part of V1.0.
 
 ## Student GPA Record System
 
 A console program for entering student and course records, calculating semester GPA, displaying reports, and saving records to `students.txt`. Uses structures, vectors, functions, input validation, and file output.
-
-The source was copied unchanged from the local `Inventory_Management_System` folder; its project name reflects the program it contains.
 
 ### Build and run
 
